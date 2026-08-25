@@ -1,0 +1,4 @@
+sql/
+*.backup
+__pycache__/
+*.pyc
